@@ -1,0 +1,6 @@
+id=usb_dongle_no_autosuspend
+name=USB Dongle No Autosuspend
+version=v1.0
+versionCode=1
+author=kabukabu
+description=Disable USB autosuspend for G20S 2.4G dongle (1915:1025) so the first key press after idle is not dropped.
