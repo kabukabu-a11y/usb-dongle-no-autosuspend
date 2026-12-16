@@ -27,3 +27,7 @@ KernelSU module to disable USB autosuspend for 2.4G remote dongles (fixes first 
 1. [Releases](https://github.com/kabukabu-a11y/usb-dongle-no-autosuspend/releases) から `usb-dongle-no-autosuspend-v1.0.zip` をダウンロードします。
 2. KernelSU-Nextで、モジュールとしてそのzipをインストールします。
 3. 端末を再起動します。
+
+## ライセンス
+
+Apache License 2.0（[LICENSE](LICENSE)）
